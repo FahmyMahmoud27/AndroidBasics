@@ -1,0 +1,31 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Android Basics</string>
+
+    <!-- Facebook Login Screen -->
+    <string name="facebook">Facebook</string>
+    <string name="email">Email</string>
+    <string name="email_or_phone_number">Email or Phone Number</string>
+    <string name="password">Password</string>
+    <string name="write_your_email">Write your email</string>
+    <string name="write_your_password">Write your password</string>
+    <string name="log_in">Log In</string>
+
+    <!-- Magazine Screen -->
+    <string name="available_hotels">Available Hotels</string>
+    <string name="sharm_el_shikh">Sharm El Shikh</string>
+    <string name="alex">Alex</string>
+    <string name="sign_up_for_Facebook">Sign up for Facebook</string>
+    <string name="help_center">Help Center</string>
+    <string name="unblast">Unblast</string>
+    <string name="_2_hrs">2 hrs · 🌎</string>
+    <string name="threeDot">...</string>
+    <string name="buckle_up_because_change_is_coming_to_wordpress">Buckle up, because change is coming to wordpress</string>
+    <string name="http_blast_ncbi_nlm_nih_blast_cgi">https://unblast.com/color-schemes/</string>
+    <string name="_12">❤️😍👍 1K</string>
+    <string name="_5_share">27 Share</string>
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="share">Share</string>
+</resources>
+
